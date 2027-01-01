@@ -1,0 +1,90 @@
+{
+  "schema_version": "1.0.0",
+  "language_code": "en",
+  "language_name": "English",
+  "clinical_safety_disclaimer": "First-Level Screening / Triage Risk (Not a Confirmatory Diagnosis)",
+  "ui": {
+    "app_title": "PoshanScan",
+    "subtitle": "Offline Child Nutrition & Anemia Screening",
+    "new_screening": "New Child Screening",
+    "child_list": "Registered Children",
+    "sync_now": "Sync Pending Records",
+    "offline_mode": "Offline Mode Ready",
+    "pending_sync_count": "Pending Sync",
+    "synced_label": "Synced",
+    "child_ref_label": "Child ID / Local Reference",
+    "age_months_label": "Age (months, 0-60)",
+    "sex_label": "Sex",
+    "sex_male": "Boy (M)",
+    "sex_female": "Girl (F)",
+    "weight_kg_label": "Weight (kg)",
+    "height_cm_label": "Length / Height (cm)",
+    "muac_cm_label": "MUAC (cm)",
+    "edema_label": "Bilateral Pitting Edema",
+    "capture_card_title": "Capture Calibration Card + ROI",
+    "capture_instructions": "Align all 4 corner markers and place target area inside center box under even indirect light.",
+    "quality_rejected": "Photo rejected due to glare, blur, or missing card markers. Please retake.",
+    "retake_photo": "Retake Photo",
+    "run_screening": "Analyze Offline",
+    "results_title": "Screening & Triage Summary",
+    "malnutrition_tier_label": "Malnutrition Risk Tier",
+    "anemia_tier_label": "Anemia Pallor Tier",
+    "diet_plan_title": "Local Nutrition & Care Plan",
+    "referral_banner": "Urgent PHC / NRC Referral Recommended",
+    "read_aloud_tts": "Read Aloud (Offline Audio)",
+    "stop_tts": "Stop Audio",
+    "save_offline": "Save Offline Record",
+    "tts_unavailable": "Offline voice pack for this language is unavailable on this device."
+  },
+  "risk_tiers": {
+    "overall": {
+      "NORMAL": "Normal Growth (Low Risk)",
+      "MAM": "Moderate Acute Malnutrition (MAM)",
+      "SEVERE_SAM": "Severe Acute Malnutrition (SEVERE SAM)"
+    },
+    "hb": {
+      "NORMAL": "Normal Pallor Screen",
+      "MILD": "Mild Anemia Risk",
+      "MODERATE": "Moderate Anemia Risk",
+      "SEVERE": "Severe Anemia Risk"
+    }
+  },
+  "diet_rules": {
+    "under_6_months": [
+      "Exclusive breastfeeding on demand (day and night); avoid water, honey, or pre-lacteal feeds.",
+      "Ensure mother receives iron-folic acid (IFA) and nutritious meals at the Anganwadi."
+    ],
+    "malnutrition": {
+      "NORMAL": [
+        "Continue age-appropriate home meals 3-4 times daily with local grains, pulses, and seasonal vegetables.",
+        "Track weight and height monthly at the Anganwadi growth monitoring session."
+      ],
+      "MAM": [
+        "Provide energy-dense Take-Home Ration (THR) / Chhatua enriched with 1-2 teaspoons of oil or ghee daily.",
+        "Add 2 extra nutrient-rich snacks daily: sprouted moong/chana mash, boiled egg or milk, and seasonal fruit.",
+        "Re-weigh every 15 days at the Anganwadi Centre."
+      ],
+      "SEVERE_SAM": [
+        "Refer immediately to the nearest PHC / Nutrition Rehabilitation Centre (NRC) for clinical evaluation and therapeutic feeding.",
+        "Do not delay medical review if bilateral pitting edema, poor appetite, fever, or lethargy is present."
+      ]
+    },
+    "anemia": {
+      "NORMAL": [
+        "Include iron-rich local greens (moringa/drumstick leaves, spinach) with vitamin C (lemon/amla) weekly."
+      ],
+      "MILD": [
+        "Serve ragi (mandia) porridge or khichdi paired with finely chopped moringa/spinach leaves and a few drops of lemon.",
+        "Use small amounts of jaggery (gur) and roasted groundnut/sesame instead of refined sugar."
+      ],
+      "MODERATE": [
+        "Daily iron-rich foods: ragi/mandia, drumstick leaves, sprouted pulses, jaggery, plus boiled egg/animal protein if culturally accepted.",
+        "Schedule ANM / PHC visit within 7 days for confirmatory hemoglobin testing and pediatric IFA syrup dosing."
+      ],
+      "SEVERE": [
+        "Urgent PHC / Pediatric referral today for confirmatory blood test and medical management.",
+        "Watch for rapid breathing, extreme fatigue, or poor feeding; seek emergency care immediately."
+      ]
+    }
+  }
+}

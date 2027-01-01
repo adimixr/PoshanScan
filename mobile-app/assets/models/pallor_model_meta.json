@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.1.0",
+  "labels": [
+    "NORMAL",
+    "MILD",
+    "MODERATE",
+    "SEVERE"
+  ],
+  "feature_names": [
+    "l_mean",
+    "l_std",
+    "a_mean",
+    "a_std",
+    "b_mean",
+    "b_std",
+    "a_p25",
+    "a_p50",
+    "a_p75",
+    "erythema_index",
+    "pallor_ratio",
+    "red_l_ratio"
+  ],
+  "scaler_mean": [
+    68.780682,
+    2.019034,
+    18.51096,
+    2.068714,
+    15.371726,
+    2.055923,
+    17.114594,
+    18.512334,
+    19.906912,
+    10.825097,
+    1.514066,
+    0.286145
+  ],
+  "scaler_scale": [
+    8.866289,
+    1.967304,
+    9.37561,
+    2.022749,
+    2.348183,
+    2.045671,
+    9.485071,
+    9.376024,
+    9.465484,
+    9.850712,
+    0.481753,
+    0.17262
+  ],
+  "clinical_disclaimer_required": true,
+  "training_note": "Trained on synthetic data only; not clinically validated.",
+  "sklearn_test_accuracy": 0.9563,
+  "keras_test_accuracy": 0.9563
+}

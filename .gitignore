@@ -1,0 +1,122 @@
+# ==============================================================================
+# PoshanScan Monorepo .gitignore
+# Covers: Python (ml-pipeline, backend), Flutter/Android (mobile-app),
+#         Next.js/Node (phc-dashboard), Databases, Secrets, IDEs, OS artifacts
+# ==============================================================================
+
+# --- Environment & Secrets ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.jks
+*.keystore
+key.properties
+google-services.json
+
+# --- OS & Editor Artifacts ---
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+*.iml
+
+# --- Python (ml-pipeline & backend) ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+!mobile-app/lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+.venv/
+venv/
+ENV/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# --- ML Datasets, Checkpoints & Intermediate Artifacts ---
+ml-pipeline/data/raw/
+ml-pipeline/data/processed/
+ml-pipeline/checkpoints/
+ml-pipeline/logs/
+*.h5
+*.ckpt
+*.pb
+# Note: Production quantized .tflite models under mobile-app/assets/models/
+# may be explicitly tracked or managed via Git LFS when ready.
+
+# --- Local Databases ---
+*.db
+*.db-journal
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# --- Flutter / Dart / Android (mobile-app) ---
+mobile-app/.dart_tool/
+mobile-app/.flutter-plugins
+mobile-app/.flutter-plugins-dependencies
+mobile-app/.packages
+mobile-app/.pub-cache/
+mobile-app/.pub/
+mobile-app/build/
+mobile-app/**/Generated.xcconfig
+mobile-app/**/flutter_export_environment.sh
+mobile-app/android/.gradle/
+mobile-app/android/captures/
+mobile-app/android/gradlew
+mobile-app/android/gradlew.bat
+mobile-app/android/local.properties
+mobile-app/android/**/GeneratedPluginRegistrant.java
+mobile-app/ios/Pods/
+mobile-app/ios/.symlinks/
+mobile-app/ios/Flutter/Flutter.framework
+mobile-app/ios/Flutter/Flutter.podspec
+mobile-app/ios/Flutter/Generated.xcconfig
+mobile-app/ios/Flutter/app.flx
+mobile-app/ios/Flutter/app.zip
+mobile-app/ios/Flutter/flutter_assets/
+mobile-app/ios/ServiceDefinitions.json
+mobile-app/ios/Runner/GeneratedPluginRegistrant.*
+
+# --- Next.js / Node.js (phc-dashboard) ---
+phc-dashboard/node_modules/
+phc-dashboard/.next/
+phc-dashboard/out/
+phc-dashboard/build/
+phc-dashboard/coverage/
+phc-dashboard/.vercel
+phc-dashboard/next-env.d.ts
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# --- Logs & Temp ---
+*.log
+tmp/
+temp/

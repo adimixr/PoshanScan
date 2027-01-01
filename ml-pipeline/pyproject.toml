@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "poshanscan-ml-pipeline"
+version = "0.1.0"
+description = "PoshanScan Edge AI ML pipeline: ArUco CIELAB calibration, TFLite pallor model, WHO Z-score & trilingual nutrition rules"
+requires-python = ">=3.11,<3.13"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

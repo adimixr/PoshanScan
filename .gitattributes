@@ -1,0 +1,4 @@
+# Never change line endings in these files
+*.pdf binary
+*.png binary
+*.tflite binary
